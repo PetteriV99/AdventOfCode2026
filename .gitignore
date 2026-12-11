@@ -1,0 +1,14 @@
+# Build
+bin/
+obj/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+TestResults/
+
+# Advent of Code: omia puzzle-inputteja ei julkaista
+input*.txt
+[Ii]nputs/
