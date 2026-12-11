@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- SourceLink ei tue SHA-256-repoja (odottaa 40-merkkistä SHA-1-hashia) -->
+    <EnableSourceLink>false</EnableSourceLink>
+  </PropertyGroup>
+</Project>
